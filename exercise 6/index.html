@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Form Document</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Header Section -->
+    <header>
+      <h1>Contact Form</h1>
+      <p>Please use the form below to contact us</p>
+    </header>
+
+    <!-- Contact Form Section -->
+    <section class="contact-form">
+    
+      <form method="POST" action="">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" placeholder="Enter full name">
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="username@gmail.com">
+
+        <label for="phone">Phone:</label>
+        <input type="tel" id="phone" name="phone" placeholder="Enter your number">
+
+        <label for="subject">Subject</label>
+        <select id="subject" name="subject">
+            <option value="subject">Subject</option>
+            <option value="maths">Maths</option>
+            <option value="english">English</option>
+            <option value="physics">Physics</option>
+            <option value="isiXhosa">IsiXhosa</option>
+        </select>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Enter your message here..."></textarea>
+
+        <button type="submit">Submit</button>
+      </form>
+    </section>
+
+    <!-- Schedule Table Section -->
+    <section class="schedule">
+      <h2>Available Appointment Times</h2>
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Day</th>
+              <th>Time</th>
+              <th>Appointment</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Monday</td>
+              <td>9:00 AM - 10:30 AM</td>
+              <td>Available</td>
+            </tr>
+            <tr>
+              <td>Tuesday</td>
+              <td>10:30 AM - 11:30 AM</td>
+              <td>Available</td>
+            </tr>
+            <tr>
+              <td>Wednesday</td>
+              <td>11:00 AM - 13:30 PM </td>
+              <td>Available</td>
+            </tr>
+            <tr>
+              <td>Thursday</td>
+              <td>9:30 AM - 11:00 AM</td>
+              <td>Available</td>
+            </tr>
+            <tr>
+              <td>Friday</td>
+              <td>10:30 AM - 11:30 AM</td>
+              <td>Available</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
+
